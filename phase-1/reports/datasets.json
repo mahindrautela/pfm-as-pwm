@@ -1,0 +1,638 @@
+{
+  "advdiff-1": {
+    "fingerprint": "dfc0929f458019f6d115e68439b8858c03d3efb349efbcd9f7831679eef32ff4",
+    "level": 1,
+    "pde": "advdiff",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        0.0097329926005058,
+        0.0,
+        0.024
+      ],
+      "mu_std": [
+        0.48707724253455736,
+        1.0,
+        1.0
+      ],
+      "state_mean": [
+        -2.1933618695992927e-12
+      ],
+      "state_std": [
+        0.7919132797609711
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "vx": {
+          "r": 1.0,
+          "numerator": 4684100.225055261,
+          "denominator": 4684100.225055261,
+          "pairs": 16,
+          "signal_rms": 0.9697646030279109,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "vx": {
+          "r": 1.0,
+          "numerator": 4757828.799619407,
+          "denominator": 4757828.799619407,
+          "pairs": 16,
+          "signal_rms": 0.9773669383717186,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "wave-1": {
+    "fingerprint": "76d4ecc572e7aa02992a810dcfdbe4024a5d18748308f359e8f7cd66a9dea3cc",
+    "level": 1,
+    "pde": "wave",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        1.0048664963002534,
+        1.0,
+        0.6499999999999999
+      ],
+      "mu_std": [
+        0.24353862126727857,
+        1.0,
+        1.0
+      ],
+      "state_mean": [
+        -2.634216859349028e-12,
+        -1.1399963074972142e-11
+      ],
+      "state_std": [
+        0.8813829829095232,
+        3.9197210239550584
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "cx": {
+          "r": 1.0,
+          "numerator": 3669543.4257188514,
+          "denominator": 3669543.4257188514,
+          "pairs": 16,
+          "signal_rms": 0.6069378983272007,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "cx": {
+          "r": 1.0,
+          "numerator": 3921536.912359723,
+          "denominator": 3921536.912359723,
+          "pairs": 16,
+          "signal_rms": 0.6274316095384869,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "ch-1": {
+    "fingerprint": "51083fd4b5d0ec77e82168362693ddc95e41fe780fe3838bebb8716ba4910467",
+    "level": 1,
+    "pde": "ch",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        1.0018249361125962,
+        1.0,
+        0.02
+      ],
+      "mu_std": [
+        0.09132698297522958,
+        1.0,
+        1.0
+      ],
+      "state_mean": [
+        -5.870558140831454e-13
+      ],
+      "state_std": [
+        0.4195710525041513
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "a": {
+          "r": 1.0,
+          "numerator": 280583.9442519595,
+          "denominator": 280583.9442519595,
+          "pairs": 16,
+          "signal_rms": 0.23734749174511235,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "a": {
+          "r": 1.0,
+          "numerator": 284918.40563491476,
+          "denominator": 284918.40563491476,
+          "pairs": 16,
+          "signal_rms": 0.23917373809603057,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "advdiff-2": {
+    "fingerprint": "c59e0d568def53b916fa50fa9b1e62a2ca377100f6a4f4b160da843fcd2c0a2e",
+    "level": 2,
+    "pde": "advdiff",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        0.0015724906507654656,
+        0.012589830519116245,
+        0.024
+      ],
+      "mu_std": [
+        0.5102330142523942,
+        0.5216558252817134,
+        1.0
+      ],
+      "state_mean": [
+        -2.2034130708714046e-12
+      ],
+      "state_std": [
+        0.7919132797597951
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "vx": {
+          "r": 1.0,
+          "numerator": 9368200.449918462,
+          "denominator": 9368200.449918462,
+          "pairs": 32,
+          "signal_rms": 0.9697646030179702,
+          "negligible": false
+        },
+        "vy": {
+          "r": 1.0,
+          "numerator": 9551451.11914792,
+          "denominator": 9551451.11914792,
+          "pairs": 32,
+          "signal_rms": 0.9792034150665585,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "vx": {
+          "r": 1.0,
+          "numerator": 9515657.599874279,
+          "denominator": 9515657.599874279,
+          "pairs": 32,
+          "signal_rms": 0.9773669384043533,
+          "negligible": false
+        },
+        "vy": {
+          "r": 1.0,
+          "numerator": 9154858.24046965,
+          "denominator": 9154858.24046965,
+          "pairs": 32,
+          "signal_rms": 0.9586587765851786,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "wave-2": {
+    "fingerprint": "8a10d2c3c8d844a0689929ffdaa346ba780f3b1d80aaeb9a19f54e3274914dc3",
+    "level": 2,
+    "pde": "wave",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        1.0007862453253846,
+        1.0062949152595555,
+        0.6499999999999999
+      ],
+      "mu_std": [
+        0.2551165071261969,
+        0.26082791264085636,
+        1.0
+      ],
+      "state_mean": [
+        -4.3216409343136085e-12,
+        -2.2615730224965792e-12
+      ],
+      "state_std": [
+        0.8984655618074174,
+        3.962291910001822
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "cx": {
+          "r": 1.0,
+          "numerator": 7173798.633062108,
+          "denominator": 7173798.633062108,
+          "pairs": 32,
+          "signal_rms": 0.6000643609086576,
+          "negligible": false
+        },
+        "cy": {
+          "r": 1.0,
+          "numerator": 7163606.294650638,
+          "denominator": 7163606.294650638,
+          "pairs": 32,
+          "signal_rms": 0.5996379318105418,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "cx": {
+          "r": 1.0,
+          "numerator": 7669443.585088721,
+          "denominator": 7669443.585088721,
+          "pairs": 32,
+          "signal_rms": 0.6204476893097259,
+          "negligible": false
+        },
+        "cy": {
+          "r": 1.0,
+          "numerator": 7178521.78828871,
+          "denominator": 7178521.78828871,
+          "pairs": 32,
+          "signal_rms": 0.600261866506418,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "ch-2": {
+    "fingerprint": "b970b67a87b9eafdccb066a3e32162d84938ac2ab27021f54829f1a882108813",
+    "level": 2,
+    "pde": "ch",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        1.0002948419970246,
+        1.0,
+        0.020062949152595627
+      ],
+      "mu_std": [
+        0.09566869017232388,
+        1.0,
+        0.002608279126408565
+      ],
+      "state_mean": [
+        2.5034618750758044e-13
+      ],
+      "state_std": [
+        0.420341139335746
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "a": {
+          "r": 1.0,
+          "numerator": 557192.588941131,
+          "denominator": 557192.588941131,
+          "pairs": 32,
+          "signal_rms": 0.2365053156997048,
+          "negligible": false
+        },
+        "kappa": {
+          "r": 1.0,
+          "numerator": 459243.0596782172,
+          "denominator": 459243.0596782172,
+          "pairs": 32,
+          "signal_rms": 0.21471359405960658,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "a": {
+          "r": 1.0,
+          "numerator": 564664.6112085568,
+          "denominator": 564664.6112085568,
+          "pairs": 32,
+          "signal_rms": 0.23808581758710037,
+          "negligible": false
+        },
+        "kappa": {
+          "r": 1.0,
+          "numerator": 474880.41798955936,
+          "denominator": 474880.41798955936,
+          "pairs": 32,
+          "signal_rms": 0.21833852470078788,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "advdiff-3": {
+    "fingerprint": "a56c9d80996514964f187bf79bd5df32f81029f3b74dc5317de31e670844b57f",
+    "level": 3,
+    "pde": "advdiff",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        0.004408910721162567,
+        0.012140927836228079,
+        0.024020181218857385
+      ],
+      "mu_std": [
+        0.559215674939948,
+        0.5726665421996431,
+        0.011345548173019193
+      ],
+      "state_mean": [
+        -2.9360486371601098e-12
+      ],
+      "state_std": [
+        0.8047674545437419
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "vx": {
+          "r": 1.0,
+          "numerator": 18848837.898811404,
+          "denominator": 18848837.898811404,
+          "pairs": 64,
+          "signal_rms": 0.9726700256781299,
+          "negligible": false
+        },
+        "vy": {
+          "r": 1.0,
+          "numerator": 19210375.59827391,
+          "denominator": 19210375.59827391,
+          "pairs": 64,
+          "signal_rms": 0.981954061970614,
+          "negligible": false
+        },
+        "D": {
+          "r": 1.0,
+          "numerator": 660236.6023684286,
+          "denominator": 660236.6023684286,
+          "pairs": 64,
+          "signal_rms": 0.18204260496553176,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "vx": {
+          "r": 1.0,
+          "numerator": 19174702.417514026,
+          "denominator": 19174702.417514026,
+          "pairs": 64,
+          "signal_rms": 0.9810419064045595,
+          "negligible": false
+        },
+        "vy": {
+          "r": 1.0,
+          "numerator": 18439779.652001984,
+          "denominator": 18439779.652001984,
+          "pairs": 64,
+          "signal_rms": 0.9620576701803732,
+          "negligible": false
+        },
+        "D": {
+          "r": 1.0,
+          "numerator": 677454.191698016,
+          "denominator": 677454.191698016,
+          "pairs": 64,
+          "signal_rms": 0.18440097373360817,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "wave-3": {
+    "fingerprint": "b60abaef342f9cd46071fc553a0feedbfd347598039507b321075d32829bfd8f",
+    "level": 3,
+    "pde": "wave",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        1.0022044553605858,
+        1.0060704639181195,
+        0.6506937293982299
+      ],
+      "mu_std": [
+        0.2796078374699738,
+        0.2863332710998209,
+        0.3900032184475337
+      ],
+      "state_mean": [
+        -3.342821504739987e-12,
+        -1.2851065278254721e-11
+      ],
+      "state_std": [
+        0.9131302271943403,
+        4.032312075629251
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "cx": {
+          "r": 1.0,
+          "numerator": 14138418.447103446,
+          "denominator": 14138418.447103446,
+          "pairs": 64,
+          "signal_rms": 0.5956740222021581,
+          "negligible": false
+        },
+        "cy": {
+          "r": 1.0,
+          "numerator": 14118077.717593407,
+          "denominator": 14118077.717593407,
+          "pairs": 64,
+          "signal_rms": 0.5952453743558243,
+          "negligible": false
+        },
+        "gamma": {
+          "r": 1.0,
+          "numerator": 847298.932868001,
+          "denominator": 847298.932868001,
+          "pairs": 64,
+          "signal_rms": 0.14582318335958105,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "cx": {
+          "r": 1.0,
+          "numerator": 15113810.978340989,
+          "denominator": 15113810.978340989,
+          "pairs": 64,
+          "signal_rms": 0.6158787763723137,
+          "negligible": false
+        },
+        "cy": {
+          "r": 1.0,
+          "numerator": 14143851.07444511,
+          "denominator": 14143851.07444511,
+          "pairs": 64,
+          "signal_rms": 0.59578845381944,
+          "negligible": false
+        },
+        "gamma": {
+          "r": 1.0,
+          "numerator": 839077.3137126216,
+          "denominator": 839077.3137126216,
+          "pairs": 64,
+          "signal_rms": 0.14511397367939133,
+          "negligible": false
+        }
+      }
+    }
+  },
+  "ch-3": {
+    "fingerprint": "7b983e49f3b1f690879d30214c3ea592c27a0f53f8d6557de4f60abecd093d67",
+    "level": 3,
+    "pde": "ch",
+    "split_sizes": {
+      "train": 1024,
+      "val": 128,
+      "test_ic": 512,
+      "test_param": 512,
+      "test_both": 512
+    },
+    "shared_frame_zero": true,
+    "finite": true,
+    "stats": {
+      "mu_mean": [
+        1.0008266707602225,
+        1.0030352319590583,
+        0.020005045304714343
+      ],
+      "mu_std": [
+        0.10485293905123962,
+        0.14316663554991058,
+        0.0028363870432547983
+      ],
+      "state_mean": [
+        7.762828956409892e-13
+      ],
+      "state_std": [
+        0.42407522023975974
+      ]
+    },
+    "blind_response": {
+      "test_param": {
+        "a": {
+          "r": 1.0,
+          "numerator": 1108427.4174063099,
+          "denominator": 1108427.4174063099,
+          "pairs": 64,
+          "signal_rms": 0.23587226243979775,
+          "negligible": false
+        },
+        "b": {
+          "r": 1.0,
+          "numerator": 130887.58092853815,
+          "denominator": 130887.58092853815,
+          "pairs": 64,
+          "signal_rms": 0.08105362885739402,
+          "negligible": false
+        },
+        "kappa": {
+          "r": 1.0,
+          "numerator": 912816.491874941,
+          "denominator": 912816.491874941,
+          "pairs": 64,
+          "signal_rms": 0.21404987661428054,
+          "negligible": false
+        }
+      },
+      "test_both": {
+        "a": {
+          "r": 1.0,
+          "numerator": 1123207.7794022688,
+          "denominator": 1123207.7794022688,
+          "pairs": 64,
+          "signal_rms": 0.23743967779136094,
+          "negligible": false
+        },
+        "b": {
+          "r": 1.0,
+          "numerator": 127999.9087039497,
+          "denominator": 127999.9087039497,
+          "pairs": 64,
+          "signal_rms": 0.0801545301715123,
+          "negligible": false
+        },
+        "kappa": {
+          "r": 1.0,
+          "numerator": 943805.0785749354,
+          "denominator": 943805.0785749354,
+          "pairs": 64,
+          "signal_rms": 0.21765286982652213,
+          "negligible": false
+        }
+      }
+    }
+  }
+}

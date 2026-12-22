@@ -1,0 +1,29 @@
+{
+  "diagnostic_only": true,
+  "device": {
+    "device": "mps",
+    "hardware": "Apple M3 Ultra",
+    "precision": "bf16",
+    "torch_version": "2.11.0",
+    "cuda_version": null,
+    "threads": 4
+  },
+  "training_rows": 51,
+  "epochs": [
+    {
+      "epoch": 1,
+      "examples": 969,
+      "updates": 16,
+      "train_mse": 0.7986560423922858,
+      "seconds": 5.080136166885495
+    },
+    {
+      "epoch": 2,
+      "examples": 969,
+      "updates": 16,
+      "train_mse": 0.6328776293617776,
+      "seconds": 3.498387916944921
+    }
+  ],
+  "identical_replay": true
+}

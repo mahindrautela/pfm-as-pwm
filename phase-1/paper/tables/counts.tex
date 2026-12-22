@@ -1,0 +1,11 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{Trainable parameter counts. AD and CH share the scalar interface. WAV uses an additional dynamic field. Added counts include any copied stack.}\label{tab:count}
+\begin{tabular}{lrrrr}\toprule
+Route & Scalar total & Scalar added & WAV total & WAV added\\\midrule
+Fields & 9,865,432 & 1,024 & 9,865,688 & 1,280\\
+Copy & 16,478,168 & 6,613,760 & 16,478,680 & 6,614,272\\
+AdaLN & 10,950,616 & 1,086,208 & 10,951,128 & 1,086,720\\
+Additive & 9,963,736 & 99,328 & 9,964,248 & 99,840\\
+\bottomrule\end{tabular}
+\end{table}

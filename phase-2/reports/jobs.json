@@ -1,0 +1,4274 @@
+[
+  {
+    "id": "c13-d100-scratch",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c13-d100-pretrained",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c14-d100-scratch",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c14-d100-pretrained",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c15-d100-scratch",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c15-d100-pretrained",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c16-d100-scratch",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c16-d100-pretrained",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c17-d100-scratch",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c17-d100-pretrained",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c18-d100-scratch",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c18-d100-pretrained",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c19-d100-scratch",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c19-d100-pretrained",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c20-d100-scratch",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c20-d100-pretrained",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c21-d100-scratch",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c21-d100-pretrained",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c22-d100-scratch",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c22-d100-pretrained",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c23-d100-scratch",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c23-d100-pretrained",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c24-d100-scratch",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c24-d100-pretrained",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c25-d100-scratch",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c25-d100-pretrained",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c26-d100-scratch",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c26-d100-pretrained",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c27-d100-scratch",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c27-d100-pretrained",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c28-d100-scratch",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c28-d100-pretrained",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c29-d100-scratch",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c29-d100-pretrained",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c30-d100-scratch",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c30-d100-pretrained",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c31-d100-scratch",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c31-d100-pretrained",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c32-d100-scratch",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c32-d100-pretrained",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c33-d100-scratch",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c33-d100-pretrained",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c34-d100-scratch",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c34-d100-pretrained",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c35-d100-scratch",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c35-d100-pretrained",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c36-d100-scratch",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c36-d100-pretrained",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 100,
+    "trajectories": 1024,
+    "score_epochs": [
+      1,
+      2,
+      4,
+      10,
+      25
+    ],
+    "updates_per_epoch": 304,
+    "warmup": 380
+  },
+  {
+    "id": "c13-d005-scratch",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c13-d005-pretrained",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c14-d005-scratch",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c14-d005-pretrained",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c15-d005-scratch",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c15-d005-pretrained",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c16-d005-scratch",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c16-d005-pretrained",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c17-d005-scratch",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c17-d005-pretrained",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c18-d005-scratch",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c18-d005-pretrained",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c19-d005-scratch",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c19-d005-pretrained",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c20-d005-scratch",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c20-d005-pretrained",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c21-d005-scratch",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c21-d005-pretrained",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c22-d005-scratch",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c22-d005-pretrained",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c23-d005-scratch",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c23-d005-pretrained",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c24-d005-scratch",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c24-d005-pretrained",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c25-d005-scratch",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c25-d005-pretrained",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c26-d005-scratch",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c26-d005-pretrained",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c27-d005-scratch",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c27-d005-pretrained",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c28-d005-scratch",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c28-d005-pretrained",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c29-d005-scratch",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c29-d005-pretrained",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c30-d005-scratch",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c30-d005-pretrained",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c31-d005-scratch",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c31-d005-pretrained",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c32-d005-scratch",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c32-d005-pretrained",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c33-d005-scratch",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c33-d005-pretrained",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c34-d005-scratch",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c34-d005-pretrained",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c35-d005-scratch",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c35-d005-pretrained",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c36-d005-scratch",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c36-d005-pretrained",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 5,
+    "trajectories": 51,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 16,
+    "warmup": 20
+  },
+  {
+    "id": "c13-d010-scratch",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c13-d010-pretrained",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c14-d010-scratch",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c14-d010-pretrained",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c15-d010-scratch",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c15-d010-pretrained",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c16-d010-scratch",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c16-d010-pretrained",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c17-d010-scratch",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c17-d010-pretrained",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c18-d010-scratch",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c18-d010-pretrained",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c19-d010-scratch",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c19-d010-pretrained",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c20-d010-scratch",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c20-d010-pretrained",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c21-d010-scratch",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c21-d010-pretrained",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c22-d010-scratch",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c22-d010-pretrained",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c23-d010-scratch",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c23-d010-pretrained",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c24-d010-scratch",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c24-d010-pretrained",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c25-d010-scratch",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c25-d010-pretrained",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c26-d010-scratch",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c26-d010-pretrained",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c27-d010-scratch",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c27-d010-pretrained",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c28-d010-scratch",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c28-d010-pretrained",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c29-d010-scratch",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c29-d010-pretrained",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c30-d010-scratch",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c30-d010-pretrained",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c31-d010-scratch",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c31-d010-pretrained",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c32-d010-scratch",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c32-d010-pretrained",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c33-d010-scratch",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c33-d010-pretrained",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c34-d010-scratch",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c34-d010-pretrained",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c35-d010-scratch",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c35-d010-pretrained",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c36-d010-scratch",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c36-d010-pretrained",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 10,
+    "trajectories": 102,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 31,
+    "warmup": 39
+  },
+  {
+    "id": "c13-d025-scratch",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c13-d025-pretrained",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c14-d025-scratch",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c14-d025-pretrained",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c15-d025-scratch",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c15-d025-pretrained",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c16-d025-scratch",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c16-d025-pretrained",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c17-d025-scratch",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c17-d025-pretrained",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c18-d025-scratch",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c18-d025-pretrained",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c19-d025-scratch",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c19-d025-pretrained",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c20-d025-scratch",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c20-d025-pretrained",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c21-d025-scratch",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c21-d025-pretrained",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c22-d025-scratch",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c22-d025-pretrained",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c23-d025-scratch",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c23-d025-pretrained",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c24-d025-scratch",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c24-d025-pretrained",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c25-d025-scratch",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c25-d025-pretrained",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c26-d025-scratch",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c26-d025-pretrained",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c27-d025-scratch",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c27-d025-pretrained",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c28-d025-scratch",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c28-d025-pretrained",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c29-d025-scratch",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c29-d025-pretrained",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c30-d025-scratch",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c30-d025-pretrained",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c31-d025-scratch",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c31-d025-pretrained",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c32-d025-scratch",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c32-d025-pretrained",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c33-d025-scratch",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c33-d025-pretrained",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c34-d025-scratch",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c34-d025-pretrained",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c35-d025-scratch",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c35-d025-pretrained",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c36-d025-scratch",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c36-d025-pretrained",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 25,
+    "trajectories": 256,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 76,
+    "warmup": 95
+  },
+  {
+    "id": "c13-d050-scratch",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c13-d050-pretrained",
+    "case": 13,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c14-d050-scratch",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c14-d050-pretrained",
+    "case": 14,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c15-d050-scratch",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c15-d050-pretrained",
+    "case": 15,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c16-d050-scratch",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c16-d050-pretrained",
+    "case": 16,
+    "task": "advdiff-2",
+    "pde": "advdiff",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c17-d050-scratch",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c17-d050-pretrained",
+    "case": 17,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c18-d050-scratch",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c18-d050-pretrained",
+    "case": 18,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c19-d050-scratch",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c19-d050-pretrained",
+    "case": 19,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c20-d050-scratch",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c20-d050-pretrained",
+    "case": 20,
+    "task": "wave-2",
+    "pde": "wave",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c21-d050-scratch",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c21-d050-pretrained",
+    "case": 21,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c22-d050-scratch",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c22-d050-pretrained",
+    "case": 22,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c23-d050-scratch",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c23-d050-pretrained",
+    "case": 23,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c24-d050-scratch",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c24-d050-pretrained",
+    "case": 24,
+    "task": "ch-2",
+    "pde": "ch",
+    "level": 2,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c25-d050-scratch",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c25-d050-pretrained",
+    "case": 25,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c26-d050-scratch",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c26-d050-pretrained",
+    "case": 26,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c27-d050-scratch",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c27-d050-pretrained",
+    "case": 27,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c28-d050-scratch",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c28-d050-pretrained",
+    "case": 28,
+    "task": "advdiff-3",
+    "pde": "advdiff",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c29-d050-scratch",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c29-d050-pretrained",
+    "case": 29,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c30-d050-scratch",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c30-d050-pretrained",
+    "case": 30,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c31-d050-scratch",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c31-d050-pretrained",
+    "case": 31,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c32-d050-scratch",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c32-d050-pretrained",
+    "case": 32,
+    "task": "wave-3",
+    "pde": "wave",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c33-d050-scratch",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c33-d050-pretrained",
+    "case": 33,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "fields",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c34-d050-scratch",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c34-d050-pretrained",
+    "case": 34,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "controlnet",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c35-d050-scratch",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c35-d050-pretrained",
+    "case": 35,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "adaln",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c36-d050-scratch",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "scratch",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  },
+  {
+    "id": "c36-d050-pretrained",
+    "case": 36,
+    "task": "ch-3",
+    "pde": "ch",
+    "level": 3,
+    "method": "additive",
+    "init": "pretrained",
+    "seed": 0,
+    "percent": 50,
+    "trajectories": 512,
+    "score_epochs": [
+      25
+    ],
+    "updates_per_epoch": 152,
+    "warmup": 190
+  }
+]

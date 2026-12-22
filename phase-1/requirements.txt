@@ -1,0 +1,9 @@
+# Python 3.12. Install the pinned LANL checkout separately (see README).
+torch==2.11.0
+numpy==2.3.5
+scipy==1.17.1
+matplotlib==3.11.2
+h5py==3.16.0
+netCDF4==1.7.6
+tqdm==4.70.1
+pytest==9.2.0

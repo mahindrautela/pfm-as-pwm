@@ -1,0 +1,140 @@
+\clearpage\section{Forecasts, response and cost}
+\begin{figure}[!htbp]\centering\includegraphics[width=\linewidth]{figures/diagnostics.pdf}
+\caption{All panels use Test C. A gives the percentage reduction in rollout error from pretraining. B shows the effect of incorrect coefficients in the pretrained arm. Blue indicates positive values and dashes indicate missing values. C compares response errors on each active axis. Points below the diagonal favor pretraining. The horizontal line indicates zero predicted response. D plots forecast error against elapsed training time, using circles for pretraining and squares for scratch. Colors in C and D denote conditioning routes.}\label{fig:diagnostics}\end{figure}
+\clearpage\section{Paired evaluations}
+\begin{table}[!htbp]
+\centering\small
+\caption{Test C mean error from scratch (S) and pretraining (P), percentage gain, and response errors by coefficient in S/P order. A dash indicates an undefined value.}\label{tab:matched}
+\begin{tabular}{llrrrl}\toprule
+Task & Route & S & P & Gain (\%) & Response S/P\\\midrule
+AD-1 & Fields & 0.280 & 0.438 & -56.6 & $v_x$ 0.361/0.459\\
+AD-1 & Copy & 0.306 & 0.458 & -49.8 & $v_x$ 0.334/0.477\\
+AD-1 & AdaLN & 0.239 & 0.476 & -99.6 & $v_x$ 0.249/0.484\\
+AD-1 & Additive & 0.230 & 0.477 & -107.5 & $v_x$ 0.266/0.471\\
+WAV-1 & Fields & 0.283 & 0.370 & -30.6 & $c_x$ 0.432/0.543\\
+WAV-1 & Copy & 0.361 & 0.392 & -8.6 & $c_x$ 0.501/0.521\\
+WAV-1 & AdaLN & 0.209 & 0.424 & -102.4 & $c_x$ 0.323/0.643\\
+WAV-1 & Additive & 0.229 & 0.408 & -78.0 & $c_x$ 0.382/0.598\\
+CH-1 & Fields & 0.354 & 0.437 & -23.7 & $a$ 0.629/1.061\\
+CH-1 & Copy & 0.287 & 0.429 & -49.5 & $a$ 0.583/0.638\\
+CH-1 & AdaLN & 0.299 & 0.468 & -56.3 & $a$ 0.590/0.749\\
+CH-1 & Additive & 0.357 & 0.453 & -26.7 & $a$ 0.642/0.788\\
+AD-2 & Fields & 0.316 & 0.471 & -49.1 & $v_x$ 0.396/0.492\quad $v_y$ 0.387/0.500\\
+AD-2 & Copy & 0.268 & 0.512 & -91.3 & $v_x$ 0.319/0.512\quad $v_y$ 0.316/0.528\\
+AD-2 & AdaLN & 0.264 & 0.506 & -91.4 & $v_x$ 0.273/0.519\quad $v_y$ 0.280/0.512\\
+AD-2 & Additive & 0.293 & 0.499 & -70.6 & $v_x$ 0.319/0.489\quad $v_y$ 0.320/0.491\\
+WAV-2 & Fields & 0.326 & 0.366 & -12.4 & $c_x$ 0.478/0.526\quad $c_y$ 0.474/0.513\\
+WAV-2 & Copy & 0.339 & 0.390 & -14.9 & $c_x$ 0.484/0.523\quad $c_y$ 0.485/0.532\\
+WAV-2 & AdaLN & 0.209 & 0.423 & -102.3 & $c_x$ 0.318/0.636\quad $c_y$ 0.320/0.549\\
+WAV-2 & Additive & 0.251 & 0.412 & -64.0 & $c_x$ 0.412/0.603\quad $c_y$ 0.417/0.554\\
+CH-2 & Fields & 0.359 & 0.437 & -21.7 & $a$ 0.644/0.905\quad $\kappa$ 0.792/1.079\\
+CH-2 & Copy & 0.302 & 0.424 & -40.3 & $a$ 0.574/0.666\quad $\kappa$ 0.781/0.753\\
+CH-2 & AdaLN & 0.288 & 0.471 & -63.6 & $a$ 0.558/0.756\quad $\kappa$ 0.715/0.909\\
+CH-2 & Additive & 0.358 & 0.455 & -27.0 & $a$ 0.637/0.755\quad $\kappa$ 0.794/0.831\\
+AD-3 & Fields & 0.306 & 0.490 & -60.1 & $v_x$ 0.375/0.496\quad $v_y$ 0.367/0.518\quad $D$ 0.623/0.810\\
+AD-3 & Copy & 0.268 & 0.501 & -86.9 & $v_x$ 0.314/0.505\quad $v_y$ 0.308/0.512\quad $D$ 0.545/0.585\\
+AD-3 & AdaLN & 0.250 & 0.499 & -99.3 & $v_x$ 0.264/0.497\quad $v_y$ 0.272/0.494\quad $D$ 0.473/0.503\\
+AD-3 & Additive & 0.281 & 0.484 & -72.1 & $v_x$ 0.312/0.469\quad $v_y$ 0.315/0.488\quad $D$ 0.530/0.532\\
+WAV-3 & Fields & 0.322 & 0.350 & -8.6 & $c_x$ 0.476/0.494\quad $c_y$ 0.480/0.481\quad $\gamma$ 0.634/0.587\\
+WAV-3 & Copy & 0.343 & 0.383 & -11.8 & $c_x$ 0.494/0.516\quad $c_y$ 0.489/0.516\quad $\gamma$ 0.477/0.583\\
+WAV-3 & AdaLN & 0.197 & 0.412 & -109.3 & $c_x$ 0.308/0.614\quad $c_y$ 0.307/0.534\quad $\gamma$ 0.355/0.626\\
+WAV-3 & Additive & 0.247 & 0.403 & -62.8 & $c_x$ 0.405/0.591\quad $c_y$ 0.408/0.547\quad $\gamma$ 0.484/0.620\\
+CH-3 & Fields & 0.361 & 0.460 & -27.4 & $a$ 0.638/0.933\quad $b$ 0.801/2.090\quad $\kappa$ 0.786/1.055\\
+CH-3 & Copy & 0.292 & 0.433 & -48.6 & $a$ 0.578/0.668\quad $b$ 0.676/0.795\quad $\kappa$ 0.795/0.750\\
+CH-3 & AdaLN & 0.298 & 0.471 & -58.2 & $a$ 0.548/0.762\quad $b$ 0.779/0.866\quad $\kappa$ 0.701/0.914\\
+CH-3 & Additive & 0.363 & 0.456 & -25.4 & $a$ 0.640/0.751\quad $b$ 0.731/0.885\quad $\kappa$ 0.794/0.818\\
+\bottomrule\end{tabular}
+\end{table}
+\clearpage
+\begin{table}[!htbp]
+\centering\small
+\caption{Additional evaluations in scratch/pretrained order. The first two scores use Tests A and B. Terminal error, error increase after shifting coefficients and failure fraction use Test C.}\label{tab:extra}
+\begin{tabular}{lllllll}\toprule
+Task & Route & Test A & Test B & Terminal & Shift & Failure\\\midrule
+AD-1 & Fields & 0.285/0.445 & 0.265/0.433 & 0.467/0.721 & 0.372/0.267 & 0.000/0.000\\
+AD-1 & Copy & 0.310/0.463 & 0.292/0.454 & 0.509/0.751 & 0.344/0.250 & 0.000/0.000\\
+AD-1 & AdaLN & 0.246/0.482 & 0.212/0.471 & 0.411/0.773 & 0.435/0.255 & 0.000/0.000\\
+AD-1 & Additive & 0.238/0.484 & 0.212/0.470 & 0.398/0.769 & 0.441/0.248 & 0.000/0.000\\
+WAV-1 & Fields & 0.288/0.372 & 0.257/0.360 & 0.508/0.672 & 0.181/0.140 & 0.000/0.000\\
+WAV-1 & Copy & 0.362/0.393 & 0.350/0.386 & 0.635/0.681 & 0.118/0.129 & 0.000/0.000\\
+WAV-1 & AdaLN & 0.211/0.427 & 0.182/0.413 & 0.366/0.782 & 0.208/0.126 & 0.000/0.000\\
+WAV-1 & Additive & 0.233/0.411 & 0.205/0.400 & 0.423/0.746 & 0.209/0.131 & 0.000/0.000\\
+CH-1 & Fields & 0.354/0.440 & 0.298/0.424 & 0.521/0.655 & 0.028/0.020 & 0.000/0.000\\
+CH-1 & Copy & 0.287/0.428 & 0.230/0.412 & 0.407/0.669 & 0.018/0.009 & 0.000/0.000\\
+CH-1 & AdaLN & 0.300/0.468 & 0.237/0.453 & 0.446/0.757 & 0.030/0.010 & 0.000/0.000\\
+CH-1 & Additive & 0.358/0.453 & 0.322/0.437 & 0.536/0.734 & 0.033/0.012 & 0.000/0.000\\
+AD-2 & Fields & 0.331/0.492 & 0.305/0.464 & 0.543/0.794 & 0.556/0.425 & 0.000/0.000\\
+AD-2 & Copy & 0.273/0.530 & 0.258/0.509 & 0.440/0.846 & 0.596/0.386 & 0.000/0.000\\
+AD-2 & AdaLN & 0.283/0.527 & 0.236/0.499 & 0.461/0.854 & 0.643/0.410 & 0.000/0.000\\
+AD-2 & Additive & 0.319/0.514 & 0.275/0.495 & 0.518/0.833 & 0.631/0.401 & 0.000/0.000\\
+WAV-2 & Fields & 0.340/0.374 & 0.304/0.355 & 0.580/0.659 & 0.329/0.293 & 0.000/0.000\\
+WAV-2 & Copy & 0.344/0.396 & 0.327/0.383 & 0.602/0.674 & 0.281/0.271 & 0.000/0.000\\
+WAV-2 & AdaLN & 0.213/0.429 & 0.182/0.411 & 0.364/0.791 & 0.417/0.283 & 0.000/0.000\\
+WAV-2 & Additive & 0.264/0.419 & 0.228/0.404 & 0.471/0.748 & 0.396/0.272 & 0.000/0.000\\
+CH-2 & Fields & 0.363/0.443 & 0.315/0.422 & 0.524/0.650 & 0.042/0.031 & 0.000/0.000\\
+CH-2 & Copy & 0.306/0.425 & 0.248/0.405 & 0.427/0.682 & 0.037/0.037 & 0.000/0.000\\
+CH-2 & AdaLN & 0.291/0.472 & 0.226/0.457 & 0.427/0.762 & 0.058/0.031 & 0.000/0.000\\
+CH-2 & Additive & 0.362/0.457 & 0.326/0.439 & 0.535/0.737 & 0.049/0.033 & 0.000/0.000\\
+AD-3 & Fields & 0.341/0.519 & 0.292/0.484 & 0.518/0.832 & 0.562/0.387 & 0.000/0.000\\
+AD-3 & Copy & 0.279/0.540 & 0.258/0.496 & 0.444/0.830 & 0.587/0.384 & 0.000/0.000\\
+AD-3 & AdaLN & 0.290/0.532 & 0.222/0.494 & 0.441/0.838 & 0.642/0.400 & 0.000/0.000\\
+AD-3 & Additive & 0.333/0.526 & 0.264/0.480 & 0.505/0.816 & 0.627/0.405 & 0.000/0.000\\
+WAV-3 & Fields & 0.343/0.361 & 0.299/0.340 & 0.560/0.631 & 0.317/0.310 & 0.000/0.000\\
+WAV-3 & Copy & 0.354/0.395 & 0.331/0.376 & 0.605/0.665 & 0.277/0.274 & 0.000/0.000\\
+WAV-3 & AdaLN & 0.204/0.425 & 0.172/0.403 & 0.344/0.765 & 0.427/0.285 & 0.000/0.000\\
+WAV-3 & Additive & 0.270/0.416 & 0.225/0.394 & 0.465/0.733 & 0.395/0.281 & 0.000/0.000\\
+CH-3 & Fields & 0.365/0.461 & 0.319/0.444 & 0.523/0.686 & 0.046/0.029 & 0.000/0.000\\
+CH-3 & Copy & 0.295/0.434 & 0.239/0.416 & 0.414/0.687 & 0.051/0.049 & 0.000/0.000\\
+CH-3 & AdaLN & 0.301/0.471 & 0.241/0.456 & 0.437/0.766 & 0.070/0.043 & 0.000/0.000\\
+CH-3 & Additive & 0.366/0.457 & 0.331/0.440 & 0.538/0.738 & 0.061/0.044 & 0.000/0.000\\
+\bottomrule\end{tabular}
+\end{table}
+\clearpage
+\begin{table}[!htbp]
+\centering\small
+\caption{Common-time validation on tasks with all eight runs. Entries give selected epoch, elapsed training seconds and validation error. The cap is in seconds.}\label{tab:cost}
+\begin{tabular}{llrll}\toprule
+Task & Route & Cap & Scratch & Pretrained\\\midrule
+AD-1 & Fields & 970.8 & 10 / 626.1 / 0.275 & 2 / 122.9 / 0.439\\
+AD-1 & Copy & 970.8 & 8 / 595.8 / 0.303 & 5 / 370.8 / 0.458\\
+AD-1 & AdaLN & 970.8 & 8 / 409.5 / 0.231 & 1 / 50.6 / 0.476\\
+AD-1 & Additive & 970.8 & 19 / 926.6 / 0.227 & 1 / 48.1 / 0.475\\
+WAV-1 & Fields & 1231.3 & 17 / 1110.1 / 0.285 & 17 / 1102.5 / 0.374\\
+WAV-1 & Copy & 1231.3 & 11 / 959.5 / 0.360 & 14 / 1221.9 / 0.401\\
+WAV-1 & AdaLN & 1231.3 & 12 / 770.4 / 0.198 & 19 / 1222.6 / 0.427\\
+WAV-1 & Additive & 1231.3 & 19 / 1170.5 / 0.223 & 20 / 1231.3 / 0.413\\
+CH-1 & Fields & 963.3 & 15 / 924.1 / 0.336 & 1 / 60.8 / 0.426\\
+CH-1 & Copy & 963.3 & 11 / 814.9 / 0.276 & 11 / 815.5 / 0.439\\
+CH-1 & AdaLN & 963.3 & 18 / 916.6 / 0.282 & 17 / 867.4 / 0.458\\
+CH-1 & Additive & 963.3 & 20 / 963.3 / 0.330 & 18 / 867.6 / 0.445\\
+AD-2 & Fields & 966.1 & 14 / 864.0 / 0.307 & 2 / 121.9 / 0.463\\
+AD-2 & Copy & 966.1 & 10 / 741.8 / 0.267 & 2 / 146.9 / 0.508\\
+AD-2 & AdaLN & 966.1 & 10 / 509.0 / 0.248 & 1 / 50.6 / 0.500\\
+AD-2 & Additive & 966.1 & 19 / 917.6 / 0.280 & 17 / 820.6 / 0.496\\
+WAV-2 & Fields & 1241.7 & 19 / 1238.9 / 0.317 & 19 / 1235.1 / 0.364\\
+WAV-2 & Copy & 1241.7 & 11 / 965.3 / 0.340 & 13 / 1155.1 / 0.404\\
+WAV-2 & AdaLN & 1241.7 & 12 / 788.5 / 0.195 & 16 / 1191.6 / 0.434\\
+WAV-2 & Additive & 1241.7 & 19 / 1229.3 / 0.241 & 20 / 1241.7 / 0.414\\
+CH-2 & Fields & 983.5 & 14 / 871.4 / 0.344 & 1 / 61.2 / 0.421\\
+CH-2 & Copy & 983.5 & 12 / 910.0 / 0.294 & 12 / 896.6 / 0.416\\
+CH-2 & AdaLN & 983.5 & 18 / 928.0 / 0.274 & 19 / 975.1 / 0.459\\
+CH-2 & Additive & 983.5 & 20 / 983.5 / 0.334 & 1 / 50.3 / 0.472\\
+AD-3 & Fields & 3021.3 & 12 / 2421.0 / 0.305 & 3 / 452.9 / 0.485\\
+AD-3 & Copy & 3021.3 & 10 / 1855.2 / 0.267 & 3 / 476.4 / 0.504\\
+AD-3 & AdaLN & 3021.3 & 10 / 1978.6 / 0.243 & 4 / 537.9 / 0.502\\
+AD-3 & Additive & 3021.3 & 17 / 2785.4 / 0.281 & 7 / 1223.1 / 0.491\\
+WAV-3 & Fields & 1240.7 & 4 / 1016.9 / 0.636 & 4 / 1092.4 / 0.500\\
+WAV-3 & Copy & 1240.7 & 3 / 1087.2 / 0.552 & 3 / 1115.4 / 0.536\\
+WAV-3 & AdaLN & 1240.7 & 4 / 1030.2 / 0.434 & 15 / 1231.0 / 0.426\\
+WAV-3 & Additive & 1240.7 & 19 / 1190.1 / 0.247 & 20 / 1240.7 / 0.405\\
+CH-3 & Fields & 966.6 & 15 / 933.6 / 0.348 & 2 / 121.7 / 0.447\\
+CH-3 & Copy & 966.6 & 12 / 893.1 / 0.285 & 11 / 818.0 / 0.450\\
+CH-3 & AdaLN & 966.6 & 18 / 918.7 / 0.283 & 17 / 868.1 / 0.461\\
+CH-3 & Additive & 966.6 & 19 / 918.6 / 0.339 & 16 / 772.4 / 0.444\\
+\bottomrule\end{tabular}
+\end{table}
+\clearpage\section{Rollout diagnostics}
+\begin{figure}[h]\centering\includegraphics[width=\linewidth]{figures/horizon.pdf}
+\caption{Stepwise error on Test C with three varying coefficients. Solid curves use pretraining and dashed curves start from scratch. Empty panels await evaluation.}\end{figure}
+\begin{figure}[h]\centering\includegraphics[width=.79\linewidth]{figures/example.png}
+\caption{AD-3, fields method with pretraining, first Test C example. The solver and prediction use the same scale. The bottom row shows absolute error.}\end{figure}

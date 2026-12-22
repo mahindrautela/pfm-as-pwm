@@ -1,0 +1,79 @@
+{
+  "title": "When Can PDE Foundation Models Serve as World Models?",
+  "phase": 2,
+  "status": "approved",
+  "matrix": {
+    "case_order": ["level", "pde", "method"],
+    "first_case_id": 13,
+    "levels": [2, 3],
+    "pdes": ["advdiff", "wave", "ch"],
+    "active_slot_order_zero_based": {
+      "advdiff": [0, 1, 2],
+      "wave": [0, 1, 2],
+      "ch": [0, 2, 1]
+    },
+    "methods": ["fields", "controlnet", "adaln", "additive"],
+    "initializations": ["scratch", "pretrained"],
+    "seeds": [0]
+  },
+  "training": {
+    "epochs": 25,
+    "batch_size": 64,
+    "eval_batch": 32,
+    "drop_last": false,
+    "optimizer": "AdamW",
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "weight_decay": 0.01,
+    "weight_decay_exclusions": ["bias", "LayerNorm"],
+    "clip": 1.0,
+    "peak_lr": 5e-5,
+    "rate_applies_to": "all_trainable_parameters",
+    "schedule": "linear_warmup_then_cosine",
+    "warmup_fraction": 0.05,
+    "warmup_rounding": "nearest_integer",
+    "final_lr_ratio": 0.1,
+    "frozen": false,
+    "normalization": "selected_training_rows_only",
+    "loss": "standardized_next_state_mse"
+  },
+  "reference": {
+    "trajectories": 1024,
+    "score_after_epochs": [1, 2, 4, 10, 25]
+  },
+  "data_study": {
+    "subset_order_seed": 20261221,
+    "nested_prefixes": true,
+    "nominal_percent": [5, 10, 25, 50, 100],
+    "trajectories": [51, 102, 256, 512, 1024],
+    "score_after_epochs": [25]
+  },
+  "test": {
+    "ic_ids": [56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71],
+    "parameter_count": 32,
+    "sampler": "scipy.stats.qmc.LatinHypercube",
+    "seed_by_level": {"2": 20261223, "3": 20261224},
+    "shared_within_task": true,
+    "target_frames_inclusive": [1, 19],
+    "metrics": ["one_step_rmse", "rollout_rmse"],
+    "units": "physical",
+    "channel_reduction": "separate",
+    "sum_squared_error_dtype": "float64"
+  },
+  "appendix": {
+    "ic_id": 56,
+    "parameter_id": 0,
+    "frames": [0, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19],
+    "rows": ["ground_truth", "scratch", "pretrained"],
+    "share_color_scale_across_budgets_per_channel": true
+  },
+  "totals": {
+    "matched_cases": 24,
+    "unique_runs": 240,
+    "epochs": 6000,
+    "optimizer_updates": 694800,
+    "test_trajectories_per_task": 512,
+    "paired_evaluations": 216,
+    "appendix_panels": 288
+  }
+}

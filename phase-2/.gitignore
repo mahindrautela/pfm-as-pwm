@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.mplconfig/
+data/
+runs/
+*.pt
+*.tmp
+.DS_Store
+*.aux
+*.bbl
+*.blg
+*.out
+*.log
+*.fls
+*.fdb_latexmk
+*.toc

@@ -1,0 +1,670 @@
+{
+  "recipe": {
+    "microbatch": 64,
+    "eval_batch": 32,
+    "effective_batch": 64,
+    "epochs": 20,
+    "warmup": 304,
+    "native_lr": 0.0001,
+    "new_lr": 0.0003,
+    "min_lr_ratio": 0.1,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "clip": 1.0
+  },
+  "total": 72,
+  "jobs": [
+    {
+      "run_id": "advdiff-k1-fields-scratch-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k1-fields-pretrained-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k1-controlnet-scratch-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k1-controlnet-pretrained-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k1-adaln-scratch-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k1-adaln-pretrained-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k1-additive-scratch-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k1-additive-pretrained-s0",
+      "level": 1,
+      "pde": "advdiff",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-fields-scratch-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-fields-pretrained-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-controlnet-scratch-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-controlnet-pretrained-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-adaln-scratch-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-adaln-pretrained-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-additive-scratch-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k1-additive-pretrained-s0",
+      "level": 1,
+      "pde": "wave",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-fields-scratch-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-fields-pretrained-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-controlnet-scratch-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-controlnet-pretrained-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-adaln-scratch-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-adaln-pretrained-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-additive-scratch-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k1-additive-pretrained-s0",
+      "level": 1,
+      "pde": "ch",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-fields-scratch-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-fields-pretrained-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-controlnet-scratch-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-controlnet-pretrained-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-adaln-scratch-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-adaln-pretrained-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-additive-scratch-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k2-additive-pretrained-s0",
+      "level": 2,
+      "pde": "advdiff",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-fields-scratch-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-fields-pretrained-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-controlnet-scratch-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-controlnet-pretrained-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-adaln-scratch-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-adaln-pretrained-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-additive-scratch-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k2-additive-pretrained-s0",
+      "level": 2,
+      "pde": "wave",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-fields-scratch-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-fields-pretrained-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-controlnet-scratch-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-controlnet-pretrained-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-adaln-scratch-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-adaln-pretrained-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-additive-scratch-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k2-additive-pretrained-s0",
+      "level": 2,
+      "pde": "ch",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-fields-scratch-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-fields-pretrained-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-controlnet-scratch-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-controlnet-pretrained-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-adaln-scratch-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-adaln-pretrained-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-additive-scratch-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "advdiff-k3-additive-pretrained-s0",
+      "level": 3,
+      "pde": "advdiff",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-fields-scratch-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-fields-pretrained-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-controlnet-scratch-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-controlnet-pretrained-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-adaln-scratch-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-adaln-pretrained-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-additive-scratch-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "wave-k3-additive-pretrained-s0",
+      "level": 3,
+      "pde": "wave",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-fields-scratch-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "fields",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-fields-pretrained-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "fields",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-controlnet-scratch-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "controlnet",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-controlnet-pretrained-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "controlnet",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-adaln-scratch-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "adaln",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-adaln-pretrained-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "adaln",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-additive-scratch-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "additive",
+      "init": "scratch",
+      "seed": 0,
+      "frozen": false
+    },
+    {
+      "run_id": "ch-k3-additive-pretrained-s0",
+      "level": 3,
+      "pde": "ch",
+      "method": "additive",
+      "init": "pretrained",
+      "seed": 0,
+      "frozen": false
+    }
+  ]
+}

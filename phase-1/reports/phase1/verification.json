@@ -1,0 +1,23 @@
+{
+  "runs": 72,
+  "matched_pairs": 36,
+  "epochs": 1440,
+  "updates": 437760,
+  "transition_presentations": 28016640,
+  "evaluated_trajectories_including_validation": 119808,
+  "response_scores_both_splits": 288,
+  "failures": {
+    "nonfinite": 0,
+    "divergent": 0
+  },
+  "cumulative_gpu_event_hours": 37.33485296057305,
+  "thermal": {
+    "samples": {
+      "nominal": 19500,
+      "fair": 9235
+    },
+    "paused_samples": 0,
+    "final": "nominal"
+  },
+  "queue_elapsed_hours": 42.23143303916667
+}

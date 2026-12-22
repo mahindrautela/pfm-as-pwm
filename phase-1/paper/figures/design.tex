@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=0.115cm,y=0.115cm,font=\footnotesize]
+\definecolor{train}{HTML}{146480}
+\definecolor{valid}{HTML}{9C652C}
+\definecolor{newic}{HTML}{2D8072}
+\definecolor{newmu}{HTML}{885099}
+\definecolor{both}{HTML}{B74635}
+\foreach \xx/\yy/\ww/\hh/\ink/\description in {
+0/24/32/32/train/Training,
+32/16/16/8/valid/Val.,
+0/0/32/16/newic/Test A,
+48/40/32/16/newmu/Test B,
+48/0/32/16/both/Test C}{
+\fill[\ink!13] (\xx,\yy) rectangle ++(\ww,\hh);
+\draw[step=1,thin,\ink!27] (\xx,\yy) grid ++(\ww,\hh);
+\draw[\ink] (\xx,\yy) rectangle ++(\ww,\hh);
+\node[fill=white,inner sep=2pt,text=\ink!80!black] at (\xx+\ww/2,\yy+\hh/2) {\description};
+}
+\node at (16,60) {32 seen};
+\node at (40,60) {16 new};
+\node at (64,60) {32 new};
+\node at (40,66) {\textbf{Parameter vectors}};
+\node[anchor=east] at (-2,48) {16 seen};
+\node[anchor=east] at (-2,32) {16 seen};
+\node[anchor=east] at (-2,20) {8 new};
+\node[anchor=east] at (-2,8) {16 new};
+\node[rotate=90] at (-20,28) {\textbf{Initial conditions}};
+\end{tikzpicture}

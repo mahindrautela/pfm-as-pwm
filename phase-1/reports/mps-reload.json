@@ -1,0 +1,94 @@
+{
+  "smoke": true,
+  "config": {
+    "microbatch": 64,
+    "eval_batch": 32,
+    "effective_batch": 64,
+    "epochs": 20,
+    "warmup": 304,
+    "native_lr": 0.0001,
+    "new_lr": 0.0003,
+    "min_lr_ratio": 0.1,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "clip": 1.0,
+    "active": [
+      0,
+      1,
+      2
+    ],
+    "split_sizes": {
+      "test_both": 512,
+      "test_ic": 512,
+      "test_param": 512,
+      "train": 1024,
+      "val": 128
+    },
+    "device": "mps",
+    "hardware": "Apple M3 Ultra",
+    "precision": "bf16",
+    "torch_version": "2.11.0",
+    "cuda_version": null,
+    "threads": 4,
+    "accumulation": 1,
+    "code": "bd6c5c0830fead897523bf6e2510e4923a56426517101fbf707ea3549d747ab1",
+    "updates_per_epoch": 304,
+    "fingerprint": "b60abaef342f9cd46071fc553a0feedbfd347598039507b321075d32829bfd8f",
+    "stats": {
+      "mu_mean": [
+        1.0022044553605858,
+        1.0060704639181195,
+        0.6506937293982299
+      ],
+      "mu_std": [
+        0.2796078374699738,
+        0.2863332710998209,
+        0.3900032184475337
+      ],
+      "state_mean": [
+        -3.342821504739987e-12,
+        -1.2851065278254721e-11
+      ],
+      "state_std": [
+        0.9131302271943403,
+        4.032312075629251
+      ]
+    },
+    "upstream": "667a5bd2e6504bcd18c8c7ee5c53be344ed3e996",
+    "paired_fm_sha256": "e3f8f300b11488fcd5c81ff99d33d5f63e1536acbe8afdd321eb6c91f74ec4c3",
+    "depth_one_conv": true,
+    "flop_coverage": "3x forward dense, attention and convolution MACs at 2 FLOPs/MAC. Excludes normalization, activations, softmax, optimizer and data. Approximates backward including frozen runs.",
+    "memory_measure": "sampled allocated lower bound"
+  },
+  "pde": "wave",
+  "method": "controlnet",
+  "init": "pretrained",
+  "first_update": {
+    "train_loss": 0.8191704154014587,
+    "seconds": 0.5502261249348521,
+    "peak_bytes": 3500505600,
+    "thermal_pause_seconds": 0.0,
+    "gpu_seconds": 0.549692625,
+    "updates": 1,
+    "examples": 64,
+    "flops": 1437887250432
+  },
+  "repeated_batch_after_reload": {
+    "train_loss": 0.8184820413589478,
+    "seconds": 0.29759362479671836,
+    "peak_bytes": 3726861568,
+    "thermal_pause_seconds": 0.0,
+    "gpu_seconds": 0.29681158399999996,
+    "updates": 1,
+    "examples": 64,
+    "flops": 1437887250432
+  },
+  "validation_trajectories": 128,
+  "rollout_steps": 19,
+  "validation_before_reload": 1.10048545429326,
+  "validation_after_reload": 1.10048545429326
+}

@@ -1,0 +1,24 @@
+\begin{tikzpicture}[
+font=\small,
+block/.style={draw=blue!50!black, rounded corners=3pt,fill=blue!5,align=center,
+minimum height=9mm,minimum width=24mm},
+route/.style={draw=teal!70!black,rounded corners=3pt,fill=teal!5,align=center,
+text width=32mm,minimum height=17mm,inner sep=3pt},
+flow/.style={-Latex,thick,blue!60!black}]
+\node[block] (in) at (0,0) {State $x_t$};
+\node[block] (tok) at (3,0) {Field encoder\\and fusion};
+\node[block] (stack) at (6.4,0) {Four transformer\\blocks};
+\node[block] (dec) at (9.8,0) {Decoder};
+\node[block] (out) at (12.8,0) {State $\hat x_{t+1}$};
+\draw[flow] (in) -- (tok);
+\draw[flow] (tok) -- (stack);
+\draw[flow] (stack) -- (dec);
+\draw[flow] (dec) -- (out);
+\draw[flow] (out.north) -- ++(0,0.48) -| (in.north);
+\node[fill=white,inner sep=2pt] at (6.4,0.94) {Feed predicted state back through step 19};
+\node[text=teal!65!black] at (6.4,-0.96) {\textbf{Prescribed coefficients $\mu$ at every step}\hspace{1em}One route per model};
+\node[route] at (0.55,-2.26) {\textbf{Fields}\\Append constant fields before fusion};
+\node[route] at (4.45,-2.26) {\textbf{Control copy}\\Inject features after each main block};
+\node[route] at (8.35,-2.26) {\textbf{AdaLN}\\Scale and shift each normalized output};
+\node[route] at (12.25,-2.26) {\textbf{Additive}\\Shift tokens once before block one};
+\end{tikzpicture}

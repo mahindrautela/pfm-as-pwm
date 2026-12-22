@@ -1,0 +1,15 @@
+.venv/
+deps/
+data/
+runs/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pt
+*.pth
+*.tmp
+reports/*.log
+.mplconfig/
+.DS_Store
+
+.local-archive/

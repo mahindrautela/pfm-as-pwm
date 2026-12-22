@@ -1,0 +1,265 @@
+\documentclass{article}
+\usepackage{microtype,graphicx,booktabs}
+\usepackage[hyperfootnotes=false]{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[preprint]{icml2026}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\icmltitlerunning{Predicting the Effect of a Physical Parameter Change with MORPH-Ti}
+\newcommand{\norm}[1]{\lVert #1\rVert_2}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\input{tables/findings.tex}
+\begin{document}
+\twocolumn[
+\icmltitle{Can a Pretrained PDE Model Predict the Effect of a Parameter Change?\texorpdfstring{\\}{ }
+A Crossed Experiment with MORPH-Ti}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{draft}
+\end{icmlauthorlist}
+\icmlaffiliation{draft}{Affiliation withheld for this draft}
+\icmlcorrespondingauthor{Anonymous}{withheld}
+\icmlkeywords{partial differential equations, parameter conditioning, transfer learning}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+Changing a physical coefficient can produce a small difference between two large, similar fields. A forecast error measured separately on each field can obscure that difference. We compare two predictions starting from the same initial state, changing one coefficient and holding all others fixed. We cross 32 initial states with 32 parameter vectors for training on each of nine tasks, spanning three equations and one to three varying coefficients. Four conditioning mechanisms and two initializations yield 36 matched comparisons under a fixed 20-epoch recipe. We evaluate free-running forecasts and high-minus-low responses on separate holdouts for states and coefficients. \abstractfinding
+\end{abstract}
+
+\section{Introduction}
+Start two waves with the same displacement and velocity. Let one lose energy more quickly through stronger damping. The two wave patterns may remain visually similar even as their amplitudes separate. A predictor that returns the same intermediate amplitude twice can be close to both fields. Its predicted response to damping is exactly zero.
+
+This example separates two questions about transfer. Does pretraining help a model forecast the next several states? Does it also help the model capture the effect of changing a coefficient? The second question matters when a user wants to compare possible futures, for example to decide which damping setting suppresses a disturbance more effectively.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.84\linewidth]{../reports/wave_response.pdf}
+\caption{One initial displacement and velocity, two damping settings. The solver holds $c_x=c_y=0.8$ fixed. The top rows show displacement, with a shared color scale. The bottom row subtracts weak from strong damping and uses a separate scale. Both simulations start from held-out initial state 20.}
+\label{fig:wave}
+\end{figure*}
+
+We study a restricted setting for physics world models. A user specifies a complete state and a vector of physical parameters. The model advances that state while the vector remains fixed. Each new choice defines a separate rollout from the same starting point. The resulting comparisons test sensitivity to prescribed coefficients. They leave open whether a model can react to an intervention midway through a trajectory.
+
+We use three systems with distinct mechanisms. Transport moves features, damped waves propagate disturbances and phase separation reorganizes a conserved field. Within each system, a sequence of three tasks increases the number of coefficients that vary across trajectories. The design makes a parameter-blind first prediction ambiguous by construction. It also supplies matched solver differences against which to evaluate the model directly.
+
+\section{Related work}
+MORPH combines convolutional tokenization with a transformer backbone and accepts heterogeneous physical fields \citep{morph}. We use its smallest autoregressive variant to keep a fully crossed comparison feasible. The model architecture and foundation weights come from the public implementation. We vary how a known vector enters that architecture.
+
+Adaptive conditioning can help parametric PDE solvers generalize across environments \citep{geps}. PhysDial studies pretrained video models under changing physical conditions, including switches in forcing within trajectories \citep{physdial}. Our independent rollouts isolate the effect of a fixed coefficient from a common initial state. The model receives no equation text or change schedule.
+
+The conditioning routes draw on the separate control branch of ControlNet \citep{controlnet} and on adaptive normalization in diffusion transformers \citep{dit}. We train both branches of the control model so that the randomly initialized arm can learn its main representation. Autoregressive error accumulation motivates evaluating the complete forecast horizon \citep{refiner}. We additionally evaluate a difference of complete forecasts.
+
+\section{Problem and measurements}
+Let $x_t$ denote the complete dynamic state. The first and third equations use one scalar field. The second requires displacement and velocity. Let $\mu$ have three physical coordinates and let $k$ denote the number that vary between trajectories. For a fixed $\mu$, the closed-loop forecast obeys
+\begin{equation}
+\hat{x}_0=x_0,\qquad
+\hat{x}_{t+1}=F_\theta(\hat{x}_t,\mu),\quad 0\leq t<19.
+\end{equation}
+We insert the prescribed vector at every step. The prediction target includes only the dynamic channels.
+
+\subsection{Forecast error}
+We first ask how close each field is to the solver trajectory. For $N$ trajectories with $C$ channels, define
+\begin{equation}
+E=\frac{1}{19NC}\sum_{i,t,c}
+\frac{\norm{\hat{x}_{itc}-x_{itc}}}{\max(\norm{x_{itc}},10^{-8})}.
+\label{eq:e}
+\end{equation}
+The spatial norm uses physical units. We give each future time $t=1,\ldots,19$, channel and trajectory equal weight. A large-amplitude velocity channel therefore cannot dominate a pooled spatial norm.
+
+\subsection{Parameter-response error}
+A parameter-sensitive model must predict the correct change between two futures. Take a pair $p$ with the same initial state and the same values of every coefficient except $j$. For channel $c$ with training standard deviation $\sigma_c$, define the standardized difference
+\begin{equation}
+d_{ptc}=\frac{x^{\mathrm{high}}_{ptc}-x^{\mathrm{low}}_{ptc}}{\sigma_c}.
+\end{equation}
+Apply the same operation to two independently predicted rollouts to obtain $\hat d$. Pool over the pairs for coordinate $j$, channels, times and spatial sites,
+\begin{equation}
+R_j=\sqrt{\frac{\sum_{p,t,c}\norm{\hat d_{ptc}-d_{ptc}}^2}
+                       {\sum_{p,t,c}\norm{d_{ptc}}^2}}.
+\label{eq:r}
+\end{equation}
+A perfect response gives zero. When the solver response has positive norm, predicting identical futures gives one. An error above one means the model's difference is less accurate than a zero response. It can still be sensitive to the input coefficient. We retain the denominator and flag signals with standardized root mean square (RMS) below $10^{-8}$.
+
+A common error in both predicted fields cancels in their difference. Conversely, a small coefficient-dependent error can be large relative to a weak physical response. Reporting both $E$ and $R_j$ distinguishes these situations.
+
+\section{Nine crossed datasets}
+\subsection{Three evolution laws}
+All equations use dimensionless coordinates on a periodic $128\times128$ grid over $[0,2\pi)^2$. Each simulation stores 20 frames including the initial state.
+
+\paragraph{Advection--diffusion (AD).}
+Horizontal and vertical velocities translate the initial field. Diffusion progressively removes fine structure,
+\begin{equation}
+u_t=-v_xu_x-v_yu_y+D\nabla^2u .
+\end{equation}
+We sample the exact Fourier solution every 0.05 time units.
+
+\paragraph{Anisotropic damped wave (WAV).}
+Directional wave speeds and damping govern
+\begin{equation}
+u_{tt}+\gamma u_t=c_x^2u_{xx}+c_y^2u_{yy}.
+\end{equation}
+Two waves at the same displacement can travel in different directions. Supplying $v=u_t$ makes the one-frame state sufficient. We evolve each Fourier oscillator exactly and store $(u,v)$ every 0.05 time units.
+
+\paragraph{Cahn--Hilliard (CH).}
+With unit mobility, a local instability competes with interfacial smoothing,
+\begin{equation}
+u_t=\nabla^2(-au+bu^3-\kappa\nabla^2u).
+\end{equation}
+We use fourth-order exponential time differencing with contour-averaged coefficients \citep{etd}. Each 0.015 output interval contains eight substeps. We retain only modes with $|k_x|,|k_y|<32$ for the cubic term. The simulation uses float64 and stored states use float32.
+
+\begin{table}[t]
+\centering
+\caption{Nested coefficient sets. Each row adds one varying coordinate. All inactive coordinates stay at the midpoint of their range. The network always receives three coordinates in the physical order given in Appendix~\ref{app:design}.}
+\label{tab:levels}
+\small
+\begin{tabular}{llll}
+\toprule
+Level & AD & WAV & CH\\
+\midrule
+1 & $v_x$ & $c_x$ & $a$\\
+2 & $v_x,v_y$ & $c_x,c_y$ & $a,\kappa$\\
+3 & $v_x,v_y,D$ & $c_x,c_y,\gamma$ & $a,b,\kappa$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Repeated initial states}
+We draw Gaussian noise, retain Fourier radii 2 through 7 and normalize the resulting smooth, zero-mean field. AD and WAV use unit RMS displacement. WAV also uses an independent velocity with RMS 4. CH uses RMS 0.18. We reuse each initial array exactly across the three levels in Table~\ref{tab:levels}.
+
+For each task, we simulate every combination of 32 training initial conditions (ICs) and 32 parameter vectors. The 32 futures of a given IC share the exact same frame zero. Every vector also occurs with 32 distinct ICs. These two directions of replication separate variation in state from variation in coefficients.
+
+\begin{table}[t]
+\centering
+\caption{Full products per dataset. Each entry under IC and vector gives the count and whether that factor occurs in training. The two joint holdout factors also appear separately in the other two tests.}
+\label{tab:split}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Split & IC & Vector & Trajectories\\
+\midrule
+Train & 32 & 32 & 1,024\\
+Validation & 8 new & 16 new & 128\\
+Test A & 16 new & 32 seen & 512\\
+Test B & 16 seen & 32 new & 512\\
+Test C & 16 new & 32 new & 512\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Separating generalization questions}
+Table~\ref{tab:split} defines the five products. We assign each trajectory to one split before constructing adjacent training pairs. Test A asks whether a familiar parameter setting transfers to a fresh state. Test B asks how the future of a familiar state changes under a new setting. Test C, the primary holdout, combines the two. Its new vectors lie inside the physical ranges used for training.
+
+We include all $2^k$ outer vertices of the active coefficient box in training. The first $2^k$ settings of the new test bank form an interior box at fractions 0.25 and 0.75 of each range. The edges of this box yield $2^{k-1}$ matched pairs per IC per active axis. Each of Tests B and C therefore supplies 16, 32 or 64 differences per axis as $k$ increases. Latin hypercube samples fill the remaining positions. We use all 512 trajectories per test for Eq.~\eqref{eq:e} and the matched edges for Eq.~\eqref{eq:r}.
+
+\begin{figure*}[t]
+\centering
+\input{figures/architecture.tex}
+\caption{Four routes for the same three standardized coefficients. The upper path recurs for 19 steps. The lower panels identify where each route enters the model. Each experiment activates one route. The control copy and the main stack both train. Only dynamic fields return as state.}
+\label{fig:methods}
+\end{figure*}
+
+\section{How the model receives parameters}
+We use the native MORPH-Ti AR(1) tokenizer, four transformer blocks of width 256 and the native decoder. An $8\times8$ spatial patch yields a $16\times16$ token grid. We insert learned field identities before fusion when multiple scalar fields are present. Otherwise, exchanging two like fields can leave the fused representation unchanged.
+
+We standardize each state channel and physical coordinate using training statistics only. For an inactive coefficient we center at its fixed value and set the scale to one. All three positions remain present. Figure~\ref{fig:methods} shows where the conditioning signal enters.
+
+\paragraph{Fields.}
+We append one constant spatial field per standardized parameter. Each has a distinct identity. The decoder produces additional slices, but only state slices enter the loss and the next step.
+
+\paragraph{Control copy.}
+The remaining three routes encode the vector with a 128-unit hidden layer, a SiLU activation and a linear map to token width. The control route adds this embedding to the input tokens of an independent copy of the initialized block stack. Each copied block contributes a learned, initially zero linear projection of its output to the matching main block. The branches share the tokenizer and use one main decoder.
+
+\paragraph{Adaptive LayerNorm (AdaLN).}
+Each pre-attention and pre-MLP normalization has a separate map from the embedding to scale and shift. We modulate the existing normalized output $h$ as $(1+\alpha)\odot h+\beta$. Both output maps start at zero, preserving the native normalization at initialization.
+
+\paragraph{Additive tokens.}
+We project the coefficient embedding once and broadcast the result over spatial tokens alongside the existing positional encoding. The final projection starts at zero. As with the control and AdaLN routes, the initial output matches the corresponding unconditioned model.
+
+\section{Matched training protocol}
+For every task and method, we compare random native initialization with the public foundation weights. We load all native weights strictly before creating the conditioning route. Each control copy inherits its own arm's native blocks. We match the random initialization of all newly introduced layers, minibatch order, hardware, precision and optimizer schedule across the two arms. All weights train, with no low-rank adapters.
+
+One epoch visits all $1{,}024\times19=19{,}456$ adjacent transitions once. The objective is mean squared error on standardized next-state channels. A batch of 64 yields 304 updates per epoch and 6,080 over 20 epochs. We use AdamW \citep{adamw} with peak learning rates $10^{-4}$ for native and copied weights and $3\times10^{-4}$ for new parameters. After 304 linear warmup steps, cosine decay reaches 10\% of peak at the last update.
+
+We run all 128 validation rollouts after every epoch and select the earliest finite minimum of Eq.~\eqref{eq:e}. All runs continue to epoch 20. The selected checkpoint determines all test outcomes. For any lower-is-better metric $M$, we report the paired percentage reduction
+\begin{equation}
+G(M)=100\frac{M_{\mathrm{scratch}}-M_{\mathrm{pretrained}}}
+                 {M_{\mathrm{scratch}}}.
+\end{equation}
+A negative value indicates negative transfer. A zero scratch error yields an undefined percentage. The comparison uses one training seed throughout.
+
+\section{Results}
+\subsection{What changes in the reference solutions?}
+\input{tables/reference.tex}
+\referencefinding
+In the three-coefficient tasks, diffusion, damping and the cubic coefficient give the weakest responses in their respective equations. Each response uses the same fraction of the parameter's range. These magnitudes depend on the chosen ranges, time horizon and initial spectrum. They explain why a modest absolute error in a difference can translate into a large relative response error.
+
+\subsection{Forecasts and coefficient responses}
+\resultfinding
+\input{tables/comparisons.tex}
+
+\subsection{Incorrect coefficients and computational cost}
+We cyclically shift the parameter IDs within each IC and measure the change in $E$ relative to correct conditioning. Each shifted prediction is available from a separate rollout starting from the same initial array. A positive change means the correct vector improved the forecast. This control measures reliance on the vector as a whole. The paired edges isolate its individual coordinates.
+
+The copy route has a larger trainable stack. To compare methods at a common measured cost, we take the shortest total training time among all eight models on a task. For each model we report its lowest validation error at or before this limit. Training time excludes validation, test inference and foundation pretraining. \costfinding
+
+\section{Discussion}
+\discussionfinding
+The level comparison has a specific interpretation. Moving from one to two wave coefficients introduces a second directional speed. Moving from two to three introduces dissipation. The physical mechanism changes along with dimension. For CH the second varying coefficient controls interfacial smoothing. These sequences probe concrete additions to a model's task. They cannot identify an isolated effect of the number of coefficients.
+
+\section{Limitations}
+All coefficient vectors stay within prescribed ranges. The input state is complete and noise-free. The study does not cover partial observations, switching parameters, extrapolation or other grids. Each pair measures adaptation under one learning-rate schedule and one seed. Repeated ICs and vectors induce dependence among trajectories. Treating 512 test trajectories as independent replications of training would understate uncertainty. We report descriptive paired outcomes. Full fine-tuning changes the backbone, so these comparisons cannot establish that fixed pretrained features alone suffice.
+
+\section{Conclusion}
+The crossed design gives each initial state multiple solver-defined futures. Measuring their differences tests a property that separate forecast errors can miss. \conclusionfinding
+
+\section*{Impact statement}
+This work evaluates numerical surrogates on synthetic periodic systems. Accurate average forecasts can conceal errors in parameter sensitivity. Decisions about physical interventions require independent validation in the intended regime. The released tests support such checks on the specified equations.
+
+\bibliography{references}
+\bibliographystyle{icml2026}
+
+\clearpage
+\appendix
+\onecolumn
+\section{Reconstructing the datasets}\label{app:design}
+\begin{figure}[!htbp]
+\centering
+\input{figures/design.tex}
+\caption{One cell represents one simulation. Every row holds the initial state fixed. Every column holds the physical vector fixed. The upper 16 training ICs also appear in Test B. Test C reuses the new ICs of Test A and the new vectors of Test B. Blank cells are outside the design.}
+\end{figure}
+\begin{table}[h]
+\centering
+\caption{Physical coordinates in the order used by the solver and network. Inactive coordinates use the midpoint.}
+\begin{tabular}{llll}
+\toprule
+Equation & Coordinates & Physical intervals & Midpoints\\
+\midrule
+AD & $(v_x,v_y,D)$ & $[-0.8,0.8],[-0.8,0.8],[0.008,0.040]$ & $(0,0,0.024)$\\
+WAV & $(c_x,c_y,\gamma)$ & $[0.6,1.4],[0.6,1.4],[0.1,1.2]$ & $(1,1,0.65)$\\
+CH & $(a,b,\kappa)$ & $[0.85,1.15],[0.8,1.2],[0.016,0.024]$ & $(1,1,0.020)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The initial field generator uses NumPy's default generator with seed $2i$ for IC identifier $i$ and $2i+1$ for wave velocity. Training uses IDs 0--15 and 28--43. Validation uses 16--19 and 44--47. Tests A and C use 20--27 and 48--55. Test B uses 0--7 and 28--35. Each task uses 56 distinct ICs. The full collection contains 24,192 trajectories, including 9,216 for training.
+
+We affinely map normalized coordinates into the physical intervals. The training bank concatenates lexicographic outer vertices, $16-2^k$ Latin hypercube points with seed 1701 and 16 points with seed 1801. The validation bank concatenates two eight-point blocks with seeds 1702 and 1802. Tests B and C share the interior vertices, $16-2^k$ points with seed 1703 and 16 points with seed 1803. Each block uses its own SciPy Latin hypercube in the active coordinates. Test A uses the training bank. No complete state--parameter pair crosses splits within a task.
+
+\section{Solver and implementation checks}
+For a translated Fourier mode we compare AD against its analytic phase and attenuation. For WAV we independently exponentiate the coupled two-state system, including the zero mode. On the eight outer corners for IC 0, we check conserved spatial means for AD and CH, the AD spatial norm and the energies
+\begin{align}
+\mathcal E_{\rm WAV}&=\tfrac12\avg{v^2+c_x^2u_x^2+c_y^2u_y^2},\\
+\mathcal E_{\rm CH}&=\avg{-au^2/2+bu^4/4+\kappa|\nabla u|^2/2}.
+\end{align}
+Angular brackets denote spatial averages with spectral derivatives. \checkfinding
+
+\section{Reproducibility and failure reporting}
+\input{tables/counts.tex}
+The reference implementation uses Python 3.12 and PyTorch 2.11.0 on Apple M3 Ultra via MPS with BF16 autocast. Spatial depth is one. Only the central plane of each zero-padded convolution contributes, so the MPS path uses the corresponding two-dimensional convolution while retaining all parameter tensors. AdamW uses $(0.9,0.999)$, $\epsilon=10^{-8}$ and weight decay 0.01 except on biases and normalization parameters. We clip the global gradient norm to one. Evaluation batches contain 32 trajectories.
+
+The native source is LANL MORPH revision \texttt{667a5bd2e6504bcd18c8c7ee5c53be344ed3e996}. The public checkpoint is \texttt{morph-Ti-FM-max\_ar1\_ep225.pth}. Its serialized epoch is 231. We use only the model weights. The repository records the full file digest and revision. Best and latest checkpoints contain optimizer, schedule, random state and the split fingerprint.
+
+A relative error above 10 in any channel or step flags a divergent trajectory. Nonfinite outcomes are counted separately and undefined scores remain missing. We retain finite divergent values without clipping. GPU event time is a training cost proxy. Sampled MPS allocations give lower bounds on peak memory. The arithmetic estimate covers dense layers, attention and convolutions, approximating a training pass as three forward passes. It excludes normalization, activations, softmax, optimizer and data movement.
+\input{tables/supplement.tex}
+\end{document}

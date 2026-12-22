@@ -1,0 +1,106 @@
+[
+  {
+    "pde": "advdiff",
+    "init": "scratch",
+    "bf16": false,
+    "prediction": {
+      "relative_l2": 2.8306027388680377e-07,
+      "max_abs": 1.0728836059570312e-06
+    },
+    "conv_gradient": {
+      "relative_l2": 2.6039329895866103e-05,
+      "max_abs": 4.7395587898790836e-08
+    }
+  },
+  {
+    "pde": "advdiff",
+    "init": "pretrained",
+    "bf16": false,
+    "prediction": {
+      "relative_l2": 2.8471210953284753e-06,
+      "max_abs": 1.3172626495361328e-05
+    },
+    "conv_gradient": {
+      "relative_l2": 1.860940938058775e-05,
+      "max_abs": 0.0002307891845703125
+    }
+  },
+  {
+    "pde": "wave",
+    "init": "scratch",
+    "bf16": false,
+    "prediction": {
+      "relative_l2": 2.8112941663493984e-07,
+      "max_abs": 1.0728836059570312e-06
+    },
+    "conv_gradient": {
+      "relative_l2": 2.4922188458731398e-05,
+      "max_abs": 2.3166649043560028e-08
+    }
+  },
+  {
+    "pde": "wave",
+    "init": "pretrained",
+    "bf16": false,
+    "prediction": {
+      "relative_l2": 6.921310614416143e-06,
+      "max_abs": 2.09808349609375e-05
+    },
+    "conv_gradient": {
+      "relative_l2": 1.510959100414766e-05,
+      "max_abs": 0.00055694580078125
+    }
+  },
+  {
+    "pde": "advdiff",
+    "init": "scratch",
+    "bf16": true,
+    "prediction": {
+      "relative_l2": 0.002164386911317706,
+      "max_abs": 0.015625
+    },
+    "conv_gradient": {
+      "relative_l2": 0.0029919955413788557,
+      "max_abs": 3.814697265625e-06
+    }
+  },
+  {
+    "pde": "advdiff",
+    "init": "pretrained",
+    "bf16": true,
+    "prediction": {
+      "relative_l2": 0.002884908113628626,
+      "max_abs": 0.015625
+    },
+    "conv_gradient": {
+      "relative_l2": 0.005009030923247337,
+      "max_abs": 0.0625
+    }
+  },
+  {
+    "pde": "wave",
+    "init": "scratch",
+    "bf16": true,
+    "prediction": {
+      "relative_l2": 0.002343755681067705,
+      "max_abs": 0.015625
+    },
+    "conv_gradient": {
+      "relative_l2": 0.003738909028470516,
+      "max_abs": 1.9073486328125e-06
+    }
+  },
+  {
+    "pde": "wave",
+    "init": "pretrained",
+    "bf16": true,
+    "prediction": {
+      "relative_l2": 0.0033068875782191753,
+      "max_abs": 0.015625
+    },
+    "conv_gradient": {
+      "relative_l2": 0.0011276742443442345,
+      "max_abs": 0.125
+    }
+  }
+]

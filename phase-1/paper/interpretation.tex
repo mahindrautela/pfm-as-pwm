@@ -1,0 +1,34 @@
+% These paragraphs interpret the archived 36-pair Phase I result.
+% generate.py includes them only for the matching portable evidence.
+\renewcommand{\abstractfinding}{Pretraining lowered validation rollout error in 30 of 36 pairs after one epoch. With checkpoints selected over 20 epochs, training from scratch yielded lower mean rollout error in all 36 pairs on the joint holdout. The median relative increase from pretraining was 56.5\%. Pretraining improved only three of 72 coefficient responses. These results distinguish early adaptation from the accuracy attained under the full schedule.}
+
+\renewcommand{\resultfinding}{Training from scratch gave lower joint-holdout error in all 36 matched comparisons (Table~\ref{tab:matched}). Across the 36 models in each arm, median $E$ was 0.292 from scratch and 0.446 with pretraining. The median of the paired percentage changes was $-56.5\%$. The sign was the same on Tests A and B, where only one factor was new (Table~\ref{tab:extra}). All 72 models improved on persistence on every test. No test trajectory crossed the divergence threshold or produced a nonfinite score.
+
+\paragraph{What changed over training?}
+The first validation pass favored pretraining in 30 pairs. By epoch 3 this count had fallen to 15, by epoch 5 to six and by epoch 20 to one (Figure~\ref{fig:learning}). Even at epoch 20, the pretrained arm had lower one-step \emph{training} loss in 32 pairs. A smaller one-step loss on observed states therefore coexisted with a larger multistep error on new states. The test comparison uses the best validation checkpoint for each arm across the entire schedule.
+
+On the first step of Test C the selected pretrained models had smaller errors in seven pairs. By step five, scratch had smaller errors in every pair. Median terminal error was 0.469 from scratch and 0.747 with pretraining. The loss of an early advantage appears both over optimization epochs and within forecasts, although the two comparisons use distinct data and metrics.
+
+\paragraph{Conditioning route and coefficient count.}
+AdaLN trained from scratch gave the smallest joint-holdout error on six of nine tasks, including all three wave tasks. The scratch control copy led on CH-1 and CH-3. Additive tokens led on AD-1. Among pretrained models the fields route led on five tasks, the copy on all three CH tasks, and additive tokens on AD-3. Rankings within an initialization therefore depend on the system.
+
+Across the 12 pairs at each level, median scratch errors were 0.285, 0.297 and 0.295. Pretrained medians were 0.438, 0.446 and 0.458. The median paired gains were $-53.1\%$, $-56.4\%$ and $-59.1\%$ respectively. Individual methods show different patterns (Figure~\ref{fig:levels}). For example, scratch AdaLN gave slightly smaller wave error at level three than at level one.
+
+\paragraph{Three exceptions for physical response.}
+Of the 72 active-axis comparisons on Test C, 69 favored scratch. A pretrained control copy improved the response to $\kappa$ on CH-2 ($0.781$ to $0.753$) and CH-3 ($0.795$ to $0.750$). Pretrained fields improved the damping response on WAV-3 ($0.634$ to $0.587$). All three changes also favored pretraining on Test B. In each case the pretrained model had worse overall state error. The result for damping in particular answers the question posed by Figure~\ref{fig:wave}. The model that better predicted the change in damping was less accurate at predicting the fields themselves.
+
+All 72 scratch response errors and 68 of the 72 pretrained response errors were below one. The largest pretrained error was 2.090 for the cubic coefficient on CH-3 with parameter fields. This coefficient had the smallest standardized signal in Table~\ref{tab:ref}. That small denominator makes errors in the predicted difference especially consequential.}
+
+\renewcommand{\costfinding}{The pretrained arm achieved a lower common-time validation error in three pairs, all on WAV-3 (Table~\ref{tab:cost}). These comparisons are sensitive to changing throughput. On WAV-3 with AdaLN, the time limit admitted four scratch epochs and fifteen pretrained epochs. Training times for the two arms differed by more than 20\% in two of 36 pairs. The primary comparison fixes the number of updates, so it avoids assigning different update budgets because of this variation.}
+
+\renewcommand{\discussionfinding}{\paragraph{Using a coefficient and predicting its effect.}
+Incorrect coefficients increased joint-holdout error for all 72 models (Figure~\ref{fig:diagnostics}). The median increase was 0.299 from scratch and 0.253 with pretraining. A model can depend on the vector and still misestimate the effect of one coordinate. The four pretrained responses above one demonstrate this distinction. Conversely, the three cases with improved responses show that a model can capture a physical difference despite a larger state error. Common forecast biases can cancel in the paired subtraction.
+
+\paragraph{Physical diagnostics.}
+For CH, the median absolute free-energy error across twelve models per arm was 0.0135 from scratch and 0.0822 after pretraining. For the damped wave the corresponding median energy errors were 2.84 and 2.93. These are trajectory- and time-averaged deviations from the solver within each system. For AD, the median across models of the trajectory-averaged maximum absolute mean drift was 0.027 from scratch and 0.034 with pretraining. These diagnostics use different physical quantities and scales.
+
+\paragraph{What might explain the reversal?}
+The pretrained model rapidly fits the one-step objective. Repeated feedback can amplify small structured errors, and training always supplies a solver state as input. Exposure to predicted states at inference is one possible contributor. The experiment does not separate that mechanism from optimization choices, the task distribution or initialization-specific learning rates. The first-step Test C results show that feedback alone cannot explain every difference.
+
+\paragraph{Interpreting the nested tasks.}}
+\renewcommand{\conclusionfinding}{Under the shared 20-epoch recipe, pretraining often helped in the first epoch, yet scratch gave better selected-checkpoint forecasts in every pair. Most models used the parameter vector successfully. The three improved pretrained responses concerned damping or interfacial energy, even though the corresponding state predictions were worse. Evaluating both quantities exposed this difference.}
