@@ -88,7 +88,7 @@ def collect(full=True):
                 require(recorded==fp and digest(root/eq/f"{split}.npy")==meta["splits"][split]["sha256"],key)
     rows,records,sse=[],{},{}
     for a,b in zip(matrix[::2],matrix[1::2],strict=True):
-        if not full and not all((RUNS[j["id"]]/"summary.json").is_file() for j in [a,b]):
+        if not full and not all((RUNS/j["id"]/"summary.json").is_file() for j in [a,b]):
             continue
         specs,arms=[],[]
         for j in [a,b]:
